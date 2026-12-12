@@ -1,6 +1,6 @@
 ---
 name: adversarial-interview
-description: Delegate an independent adversarial review of a proposed concept, project, application, or feature, then help the user decide its fate. Use only when explicitly invoked.
+description: Have an independent critic challenge a proposal and help the user decide whether to proceed.
 ---
 
 # Adversarial Interview
@@ -11,7 +11,7 @@ Pressure-test the proposal rather than validating it. This skill may follow a co
 
 Identify the documents that most directly express the proposal and its assumptions. Prefer files the user names and relevant documents in `.plans/` if applicable; include other material only when it materially affects the idea being reviewed.
 
-The reviewer must not inherit the parent conversation. If the proposal exists only in the invocation message, pass that text verbatim as neutral review material. If neither the documents nor the invocation contain enough information to identify the proposal, ask the user for the missing artifact or context before delegating.
+If the proposal is inline, quote it when clearly separated. When mixed with advocacy, extract the proposal faithfully, preserving claims, evidence, and constraints while omitting cues about the desired verdict. If you cannot identify the proposal, ask for the missing material before delegating.
 
 ## Delegate
 
@@ -28,13 +28,13 @@ Give the subagent the relevant file paths and only the minimal neutral context n
 - rank the most consequential findings and state whether they imply minor revision, fundamental reconception, abandonment, or no material change;
 - return a concise review without editing files or taking external actions.
 
-Wait for the subagent to finish. If it reports a genuine information gap, either resolve it from the scoped documents or ask the user; do not fill the gap with invented facts.
+Wait for the review. Check gaps against the scoped documents. Report remaining uncertainty alongside the findings and explain when it would change the recommendation.
 
 ## Discuss the Findings
 
 Present the strongest findings faithfully, while independently checking whether the critic overstates any point or relies on unsupported assumptions. Make an initial recommendation when the evidence supports one.
 
-Discuss the review with the user and collaboratively choose among:
+If the decision is open, ask the question most likely to change it. Help the user choose among:
 
 - preserve the concept as-is;
 - make minor revisions;
