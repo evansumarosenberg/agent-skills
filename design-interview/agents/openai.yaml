@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design Interview"
+  short_description: "Turn a concept into a functional specification"
+  default_prompt: "Use $design-interview to develop a functional specification from my concept."
+policy:
+  allow_implicit_invocation: false
