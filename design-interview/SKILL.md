@@ -9,7 +9,7 @@ Establish what the project or feature must do, for whom, and how users can tell 
 
 ## Starting Point
 
-Use the concept document the user identifies or the relevant one in `.plans/` when continuing an earlier interview. For a standalone idea, work directly from the prompt. Neither a prior interview nor a separate concept document is required.
+For a new specification, use the identified concept document, the relevant concept in `.plans/`, or the user's standalone description. When revising, start from the existing specification and preserve unrelated decisions.
 
 If the intended proposal is unclear, ask which one to use. Build on settled decisions. Treat tentative ideas and open questions as such. Follow explicit changes from the user and clarify consequential conflicts.
 
@@ -29,7 +29,7 @@ Keep asking while different answers would materially change the requirements or 
 
 ## Specification
 
-After confirmation, write a self-contained Markdown specification. Briefly establish purpose and scope, link the source concept when available, and organize requirements around the user's goals. Make expected behavior specific enough to evaluate. Separate unresolved decisions from agreed requirements. Do not invent thresholds or promote suggestions into commitments.
+After confirmation, write a self-contained Markdown specification. Briefly establish purpose and scope, link the source concept when available, and organize requirements around the user's goals. Make expected behavior specific enough to evaluate. Separate assumptions and open questions from agreed requirements. Do not invent thresholds or promote suggestions into commitments. If multiple observable behaviors fit the agreement, specify only what they share or label the additional choice as an assumption. Apply this to acceptance examples too.
 
 Include mandated technical constraints as requirements. Leave architecture choices, implementation techniques, task breakdowns, sequencing, estimates, and milestones to later planning.
 
