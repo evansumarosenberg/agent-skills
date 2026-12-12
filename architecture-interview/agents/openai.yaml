@@ -1,0 +1,6 @@
+interface:
+  display_name: "Architecture Interview"
+  short_description: "Evaluate and record consequential technical choices"
+  default_prompt: "Use $architecture-interview to recommend which architectural decisions my project needs before implementation."
+policy:
+  allow_implicit_invocation: false
