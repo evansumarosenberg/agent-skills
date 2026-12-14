@@ -27,6 +27,6 @@ After confirmation, write a concise Markdown record. Link relevant source docume
 
 Leave implementation plans, task sequences, file layouts, and milestones out of the record. Stop after reporting the written path.
 
-Use the active project directory unless directed elsewhere. Before creating files, initialize Git only if the directory is empty and outside any Git repository. Create `.plans/` and ensure the root `.gitignore` contains `/.plans/`, preserving existing entries and avoiding duplicates.
+Use the active project directory unless directed elsewhere. Before creating files, initialize Git only if the directory is empty and outside any Git repository. Create `.plans/` at the project root.
 
 Use `.plans/<concept-name>-architecture.md`. Derive the name from the concept, strip the trailing `-spec` from a specification stem, or use a short kebab-case title. Update an existing record only when revising it. Otherwise choose a distinct filename.

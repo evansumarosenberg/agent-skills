@@ -33,6 +33,6 @@ After confirmation, write a self-contained Markdown specification. Briefly estab
 
 Include mandated technical constraints as requirements. Leave architecture choices, implementation techniques, task breakdowns, sequencing, estimates, and milestones to later planning.
 
-Use the active project directory unless the user specifies another. Before creating files, initialize Git only if the directory is empty and outside any Git repository. Create `.plans/` and ensure the root `.gitignore` contains `/.plans/`, preserving existing entries and avoiding duplicates.
+Use the active project directory unless the user specifies another. Before creating files, initialize Git only if the directory is empty and outside any Git repository. Create `.plans/` at the project root.
 
 Use `.plans/<concept-name>-spec.md`, taking the name from the concept filename or a short kebab-case title. Preserve the source concept. If the destination exists, update it only when revising that specification. Otherwise choose a distinct filename. Report the written path.

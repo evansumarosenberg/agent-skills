@@ -27,9 +27,7 @@ When you can explain the concept and distinguish it from plausible alternatives,
 
 ## Concept Document
 
-Use the active project directory as the project root unless the user identifies another directory. Before creating project files, check whether the directory is empty and whether Git is already initialized. If it is empty and not already a Git repository, run `git init` there.
-
-Create `.plans/` at the project root. Ensure the root `.gitignore` contains `/.plans/`, preserving existing entries and avoiding duplicates.
+Use the active project directory as the project root unless the user identifies another directory. Before creating project files, check whether the directory is empty and whether Git is already initialized. If it is empty and not already a Git repository, run `git init` there. Create `.plans/` at the project root.
 
 Write the agreed concept to a short, descriptive kebab-case filename in `.plans/` (for example, `.plans/neighborhood-tool-library.md`). If the path already describes a different concept, choose another filename. Keep the document concise and provisional. Capture:
 
