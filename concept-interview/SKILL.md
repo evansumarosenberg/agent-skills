@@ -9,7 +9,11 @@ Establish what is being proposed, for whom, why it matters, and what kind of pro
 
 ## Interview
 
-Ask one focused question at a time. Let each answer guide the discussion. Keep asking while different answers would materially change the purpose, audience, core experience, or scope. Carry other relevant unknowns into the document.
+Ask one focused question at a time in a normal chat reply, including when requesting final confirmation. Never use AskUserQuestion, request_user_input, or any equivalent question tool. Wait for the user to answer in their own words and let each answer guide the discussion.
+
+Before asking the user to make a decision, explain why it matters for their project. When several approaches are plausible, describe the practical tradeoffs and what each would change for the people involved. Use a concrete example when it helps, and leave room for an answer beyond the options discussed.
+
+Keep asking while different answers would materially change the purpose, audience, core experience, or scope. Carry other relevant unknowns into the document.
 
 Cover, as relevant:
 

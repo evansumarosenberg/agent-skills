@@ -15,7 +15,9 @@ If the intended proposal is unclear, ask which one to use. Build on settled deci
 
 ## Interview
 
-Ask one focused question at a time. Start with the unresolved decision that most affects scope or behavior. Use concrete scenarios to expose different interpretations and explain tradeoffs when useful.
+Ask one focused question at a time in a normal chat reply, from initial clarification through final confirmation. Never use AskUserQuestion, request_user_input, or any equivalent question tool. Wait for the user to answer in their own words and let each answer guide the discussion.
+
+Start with the unresolved decision that most affects scope or behavior. Before asking the user to decide, explain why it matters. When several behaviors are plausible, walk through the same concrete scenario for each so the user can compare what people would experience and weigh the tradeoffs. Leave room for other approaches.
 
 Explore what matters for this project, including:
 
